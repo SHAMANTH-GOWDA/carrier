@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/slnx.sqlite
+/.vs/Carrier-Performance-SLA-Risk-Intelligence-System.slnx/FileContentIndex/merges
+/.vs
+/require.txt
